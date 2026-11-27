@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Merlin Vincent (concept non officiel)">
+  <!-- Favicon PROPOSÉ (Cantrelle Studio, MV03) : mêmes tracés que le monogramme MV02
+       (src/components/ui/MerlinMonogram.astro) sur fond pétrole #013445. Identité de
+       démonstration, non officielle. -->
+  <rect width="64" height="64" rx="14" fill="#013445"/>
+  <g transform="translate(4 11) scale(0.44)">
+    <defs><linearGradient id="c" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#b97543" stop-opacity="0.15"/><stop offset="35%" stop-color="#dea06a"/><stop offset="100%" stop-color="#f4c99c"/></linearGradient></defs>
+    <path fill="url(#c)" d="M2 96C18 79 42 69 66 73C84 76 96 88 126 70C106 93 86 89 68 81C46 72 22 79 2 96Z"/>
+    <g fill="#f3efe5"><path d="M5 9.5h20v2.6H5z"/><path d="M12.6 11h3v53.4h-3z"/><path d="M5 63.9h18.4v2.6H5z"/><path d="M15 11h9.4l22 49.6-3.3 6.4z"/><path d="M42.4 67h2.8l22.4-56h-2.7z"/><path d="M64.2 11h8.4v53.4h-8.4z"/><path d="M58.6 9.5h20.2v2.6H58.6z"/><path d="M57.6 63.9h21.6v2.6H57.6z"/></g>
+    <g fill="#f3efe5" stroke="#013445" stroke-width="1.4" paint-order="stroke"><path d="M64.2 30h8.4l22.1 53.4-3.6 6.6-18.5-44.6z"/><path d="M90.2 90h2.7l23.6-62.4h-2.7z"/><path d="M105.6 26h17.2v2.6h-17.2z"/></g>
+  </g>
+</svg>
